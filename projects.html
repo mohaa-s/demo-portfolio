@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>my-portfolio|projects</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header> 
+        <h1>@Mohaa </h1>
+        <nav class="main-nav">
+            <a href="index.html">HOME</a>
+            <a href="about.html">ABOUT</a>
+            <a href="projects.html" class="active">PROJECTS</a>
+            <a href="contact.html">CONTACT</a>
+            <button id="darkModeToggle">Dark Mode</button>
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="projects-list">
+                <div class="project001">
+                    <h1>Project001 - multipage</h1>
+                    <p>This is a simple multipage with html and styled with CSS. It contains a Home page, journey page, a gallery page and a contact page</p>
+                    <a href="https://mohaa-s.github.io/sitee-001/" target="_blank">View-Live</a>
+                </div>
+                <div class="project002">
+                    <h1>Project002 - </h1>
+                    <p>This is an updated version of the project002 which was not initially styled.</p>
+                    <a href="https://mohaa-s.github.io/ThisOrThat/" target="_blank">View-Live</a>
+                </div>
+            </div>
+        </section>
+        <section>
+        <h1>My Projects</h1>
+        
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button data-filter="all" class="active">All</button>
+            <button data-filter="html">HTML</button>
+            <button data-filter="css">CSS</button>
+            <button data-filter="javascript">JavaScript</button>
+        </div>
+        
+        <!-- Project Cards -->
+        <div class="projects">
+            <div class="project-card" data-category="html css">
+                <h3>Landing Page</h3>
+                <p>A clean responsive landing page built with HTML and CSS.</p>
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                </div>
+            </div>
+            
+            <div class="project-card" data-category="javascript">
+                <h3>Todo App</h3>
+                <p>Interactive todo list with add/delete functionality.</p>
+                <div class="tags">
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            
+            <div class="project-card" data-category="html css javascript">
+                <h3>Portfolio Website</h3>
+                <p>My personal portfolio with smooth animations.</p>
+                <div class="tags">
+                    <span class="tag">HTML</span>
+                    <span class="tag">CSS</span>
+                    <span class="tag">JavaScript</span>
+                </div>
+            </div>
+            
+            <div class="project-card" data-category="css">
+                <h3>CSS Art</h3>
+                <p>Pure CSS drawing of a cute cat.</p>
+                <div class="tags">
+                    <span class="tag">CSS</span>
+                </div>
+            </div>
+           </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <p>© 2025 @Mohaaa’s Portfolio</p>
+        <p>Follow Me</p>
+        <div class="links">
+            <a href="#">Twitter</a>
+            <a href="#">Instagram</a>
+            <a href="#">Github</a>
+        </div>
+    </footer>
+    <button id="backToTop" class="Back-To-Top">&#9650;</button>
+    <script src="script.js"></script>
+    
+</body>
+</html>

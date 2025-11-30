@@ -1,0 +1,326 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header{
+    background-color:aquamarine;
+    color: black;
+    margin: 0px;
+    padding: 20px;
+    text-align: center;
+}
+.logo{
+    margin-bottom: 12px;
+}
+.main-nav{
+    padding: 10px;
+    font-weight: 800;
+}
+.main-nav a{
+    border-radius: 5px;
+    border: none;
+    background-color:cadetblue;
+    color: white;
+    text-decoration: none;
+    padding: 8px 10px;
+}
+.main-nav a:hover{
+    background-color: #333;
+    transition: background 0.3s ease;
+    color: white;
+}
+.main-nav .active{
+    background-color:deeppink;
+}
+footer{
+    padding: 35px;
+    font-weight: 400;
+    margin: 10px 0;
+    background-color: #333;
+    color: aliceblue;
+}
+footer a{
+    border-radius: 5px;
+    border: none;
+    font-weight: 800;
+    background-color: cadetblue;
+    text-decoration: none;
+    padding: 8px 10px;
+    color: black;
+}
+footer a:hover{
+    color: grey;
+
+}
+.links{
+    margin-top: 20PX;
+    margin-left: 20px;
+}
+main {
+    padding: 40px;
+    min-height: 70vh;
+    background-color: lightblue;
+}
+.hero{
+    min-height: 50vh;
+    text-align: center;
+    margin: 10px;
+}
+.hero a{
+    display: inline-block;
+    border-radius: 5px;
+    border: none;
+    font-weight: 800;
+    background-color: cadetblue;
+    text-decoration: none;
+    padding: 8px 10px;
+    color: black;
+    margin-top: 10px;
+}
+.hero a:hover{
+    background-color:  #333;
+    color: #f8f9fa;
+}
+.about-me{
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 50px 20px;
+    line-height: 1.6;
+    color: #333;
+    font-family: "Poppins", sans-serif;
+}
+.about-me h2{
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 2rem;
+    color: #2c3e50;
+}
+.about-me p{
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+.skills {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.skills ul {
+    list-style: none;
+    padding: 0;
+}
+
+.skills li {
+    margin: 8px 0;
+    font-weight: 500;
+}
+.project001{
+    text-align: center;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 50vw;
+    margin: 0 auto;
+    min-height: 30vh;
+}
+.project001 a{
+    display: inline-block;
+    background-color: grey;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 8px 10px;
+    margin-top: 30px;
+}
+.project001 a:hover{
+    background-color: cadetblue;
+    cursor: pointer;
+}
+.project002{
+    text-align: center;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    padding: 20px;
+    max-width: 50vw;
+    margin: 0 auto;
+    margin-top: 30px;
+    min-height: 30vh;
+}
+.project002 a{
+    display: inline-block;
+    background-color: grey;
+    color: white;
+    font-weight: 700;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 8px 10px;
+    margin-top: 30px;
+}
+.project002 a:hover{
+    background-color: cadetblue;
+    cursor: pointer;
+}
+.info{
+    text-align: center;
+}
+#contact-form {
+    max-width: 400px;
+    margin: 50px auto;
+    border-radius: 8px;
+    background-color: #f8f9fa;
+    padding: 20px;
+}
+#contact-form label{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #333;
+}
+#contact-form input,
+#contact-form textarea{
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+    border-radius: 4px;
+    border: solid grey 1px;
+    font-size: 1rem;
+    outline: none;
+}
+#contact-form input:focus,
+#contact-form textarea:focus{
+    border-color: #4caf50;      /* turns border green */
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.4); /* glowing effect */
+}
+#contact-form button{
+    width: 100%;               /* makes button same width as inputs */
+    padding: 12px;             /* large click area */
+    background-color: #4caf50; /* green base color */
+    border: none;              /* removes default borders */
+    color: white;              /* white text on green background */
+    font-weight: 600;          /* bold text */
+    border-radius: 4px;        /* rounded edges */
+    cursor: pointer;           /* shows a hand cursor */
+}
+#contact-form button:hover{
+    background-color:  #45a049;
+    transition: background 0.3s ease;
+}
+/* In your style.css */
+.Back-To-Top {
+    display: none; /* Hide by default */
+    position: fixed; /* Keep it in the same place on scroll */
+    bottom: 20px; /* 20px from the bottom */
+    right: 30px; /* 30px from the right */
+    z-index: 99; /* Make sure it's above other elements */
+    border: none;
+    outline: none;
+    background-color: #555; /* Dark background */
+    color: white; /* White text/icon */
+    cursor: pointer;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 18px;
+    transition: background-color 0.3s; /* Smooth transition for hover */
+}
+
+.Back-To-Top:hover {
+    background-color: #007bff; /* Blue on hover */
+}
+
+/*this is for the darkmode*/
+#darkModeToggle{
+    background-color: #333;
+    color: #f8f9fa;
+    border: none;
+    border-radius: 5px;
+    text-decoration: none;
+    padding: 4px 8px;
+    cursor: pointer;
+    margin-left: 10px;
+}
+/*body{
+    transition: background-color 0.5s, color 0.5s;
+}
+body.dark-mode {
+    background-color: #1a1a1a; *//* Very dark background *
+    color: #f0f0f0; /* Light text */
+/*}
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #00bcd4; /* A light, distinct color for contrast */
+}
+/* DARK MODE OVERRIDES */
+body.dark-mode {
+    background-color: #1a1a1a;
+    color: #f0f0f0;
+}
+
+body.dark-mode header,
+body.dark-mode footer,
+body.dark-mode main,
+body.dark-mode .project001,
+body.dark-mode .project002,
+body.dark-mode .skills {
+    background-color: #222;
+    color: #eee;
+}
+
+body.dark-mode a {
+    background-color: #444;
+    color: white;
+}
+
+body.dark-mode a:hover {
+    background-color: #007bff;
+}
+
+
+/* this is for the project filters */
+.filters {
+            margin-bottom: 30px;
+            text-align: center;
+        }
+        .filters button {
+            padding: 10px 20px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            background: #333;
+            color: white;
+            border: none;
+            border-radius: 5px;
+        }
+        .filters button.active {
+            background: #007bff;
+        }
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            display: block;
+        }
+        .project-card.hidden {
+            display: none;
+        }
+        .tags {
+            margin-top: 10px;
+        }
+        .tag {
+            display: inline-block;
+            background: #007bff;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            margin-right: 5px;
+        }
